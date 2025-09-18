@@ -1,0 +1,87 @@
+body {
+    background-color: #f0f2f5;
+    font-family: 'Poppins', sans-serif;
+}
+
+.bg-dark-blue {
+    background-color: #0d1b2a;
+}
+
+.text-dark-blue {
+    color: #0d1b2a;
+}
+
+.bg-light-blue {
+    background-color: #f8f9fa;
+}
+
+.card {
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.card-title {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.form-control, .form-select {
+    border-radius: 0.75rem;
+    border: 1px solid #ced4da;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+    border-color: #86b7fe;
+}
+
+#swapBtn {
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+    color: #fff;
+    background-color: #0d6efd;
+    border: none;
+    transition: transform 0.2s ease-in-out;
+}
+
+#swapBtn:hover {
+    transform: rotate(180deg);
+    background-color: #0b5ed7;
+}
+
+#result {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #28a745;
+}
+
+.news-card, .tip-card {
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.news-card:hover, .tip-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.tip-icon {
+    font-size: 2rem;
+    color: #0d6efd;
+}
+
+.footer {
+    background-color: #0d1b2a;
+    color: #fff;
+}
+
+
+
